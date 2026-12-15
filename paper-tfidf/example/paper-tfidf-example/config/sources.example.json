@@ -1,0 +1,50 @@
+{
+ "sources": [
+  {
+   "key": "qinyuan-gov",
+   "name": "秦源市工业和信息化局",
+   "type": "GOV",
+   "connector": "web",
+   "start": "http://127.0.0.1:8765/gov/list.html",
+   "link_pattern": "/gov/a\\d+\\.html$",
+   "max_pages": 50,
+   "delay": 0.2,
+   "interval_minutes": 60,
+   "template": {
+    "title": "h1.article-title",
+    "body": "div.article-content",
+    "tags": "meta[name=keywords]@content",
+    "published": "meta[name=publishdate]@content",
+    "remove": ["div.share", "nav"]
+   }
+  },
+  {
+   "key": "qinyuan-daily",
+   "name": "秦源日报",
+   "type": "NEWS",
+   "connector": "rss",
+   "url": "http://127.0.0.1:8765/news/rss.xml",
+   "delay": 0.2,
+   "interval_minutes": 30
+  },
+  {
+   "key": "demo-patents",
+   "name": "专利摘要（示例）",
+   "type": "PAT",
+   "connector": "json",
+   "url": "http://127.0.0.1:8765/patents/api.json",
+   "items": "data.items",
+   "fields": {"title": "title", "body": "abstract", "tags": "keywords", "url": "link", "published": "date"},
+   "delay": 0.2,
+   "interval_minutes": 1440
+  },
+  {
+   "key": "inbox",
+   "name": "企业公告（导入）",
+   "type": "ENT",
+   "connector": "files",
+   "path": "examples/inbox",
+   "interval_minutes": 10
+  }
+ ]
+}

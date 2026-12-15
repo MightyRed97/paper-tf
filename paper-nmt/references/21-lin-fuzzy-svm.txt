@@ -1,0 +1,17 @@
+[21] Lin, C.-F., Wang, S.-D., 2002. Fuzzy support vector machines. IEEE Transactions on Neural Networks 13 (2), 464–471.
+
+Chun-Fu Lin and Sheng-De Wang. Fuzzy support vector machines.
+IEEE Transactions on Neural Networks, 13(2):464-471, 2002.
+DOI: https://doi.org/10.1109/72.991432
+
+Access: IEEE journal article behind a paywall; no open copy was found, so the PDF is not stored.
+
+Verification (Crossref, 2026-12-14): authors Chun-Fu Lin, Sheng-De Wang; IEEE Transactions on
+Neural Networks, volume 13, issue 2, pages 464-471, 2002.
+Abstract (OpenAlex): a support vector machine learns the decision surface from two classes of
+input points; because in many applications an input point is not fully assigned to one class,
+the authors apply a fuzzy membership to each input point and reformulate the SVM so that
+different points contribute differently to learning the decision surface (FSVM).
+
+Used in the paper for: the idea of giving each training example a fuzzy membership that scales
+its contribution to learning, which the pair weights of the proposed method follow.

@@ -1,0 +1,5 @@
+Speech and Language Processing (3rd edition draft) - Jurafsky et al. (2025)
+
+Link: https://web.stanford.edu/~jurafsky/slp3/
+
+Not included in this repository. The document is marked "All rights reserved". Read or download it free at the link above.

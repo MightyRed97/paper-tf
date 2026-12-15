@@ -1,0 +1,5 @@
+Understanding Machine Learning - From Theory to Algorithms - Shalev-Shwartz et al. (2014)
+
+Link: https://www.cs.huji.ac.il/~shais/UnderstandingMachineLearning/
+
+Not included in this repository. The free PDF is offered for personal use only and may not be redistributed. Read or download it free at the link above.

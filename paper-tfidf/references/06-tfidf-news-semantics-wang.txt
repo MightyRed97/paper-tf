@@ -1,0 +1,11 @@
+Wang, Y., 2024. Research on the TF–IDF algorithm combined with semantics for automatic extraction of keywords from network news texts. Journal of Intelligent Systems 33 (1), 20230300.
+
+DOI: https://doi.org/10.1515/jisys-2023-0300
+
+Verification: The DOI record on Crossref confirms the title, author, venue, year, volume, issue and article number (checked 2026-12-06).
+The article is open access (CC BY 4.0 according to Crossref), but the full text could not be downloaded automatically (the publisher blocks automated requests).
+
+Affiliation of the author (OpenAlex record): School of Literature, Cangzhou Normal University, Cangzhou, Hebei 061000, China.
+
+Abstract (OpenAlex record, retrieved 2026-12-06):
+As the number of online news texts continues to increase, the algorithm of automatic keyword extraction becomes a key content in facilitating users’ fast access to the desired content. This article first introduced two common algorithms: term frequency–inverse document frequency (TF–IDF) and TextRank. Then, the calculation of news title weight was added to the TF–IDF algorithm according to the characteristics of network news text. Moreover, a new automatic extraction algorithm was designed by applying Word2vec to extract semantics. The experimental results demonstrated that on the ACE2005 dataset, as the quantity of automatically extracted keywords increased, the accuracy of the TF–IDF, TextRank, and the semantics-combined TF–IDF algorithms gradually decreased, and the recall rates gradually increased. When five keywords were extracted, the gap of the semantics-combined TF–IDF algorithm with the other two algorithms was the largest, and its accuracy, recall rate, and F -measure were 72.77, 78.64, and 75.59%, respectively. Finally, the F -measure of the semantics-combined TF–IDF algorithm reached 81% for network news texts. The experimental results prove the performance of the semantics-combined TF–IDF algorithm in automatically extracting keywords from network news texts, and it will have promising applications in practice.

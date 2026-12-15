@@ -1,0 +1,13 @@
+[12] Yao, Y., 2010. Three-way decisions with probabilistic rough sets. Information Sciences 180 (3), 341–353.
+
+DOI: https://doi.org/10.1016/j.ins.2009.09.021
+
+Access: Elsevier journal article under the publisher's user licence. The author's preprint used for
+the paper is not included in this public repository, because no licence allows others to
+redistribute it. Read the article at the DOI link above.
+
+Verification (Crossref, 2026-12-14): title "Three-way decisions with probabilistic rough sets",
+author Yiyu Yao, Information Sciences, volume 180, issue 3, pages 341-353, 2010.
+
+Used in the paper for: the three-way decision of accepting, deferring or rejecting an object, which
+the paper applies to sentence pairs through their clean, fuzzy and noisy memberships.

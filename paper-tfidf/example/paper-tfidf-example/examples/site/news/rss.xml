@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0">
+<channel>
+  <title>秦源日报（示例）</title>
+  <link>http://127.0.0.1:8765/news/</link>
+  <description>示例网站，内容均为虚构</description>
+  <item>
+    <title>栖川医疗骨科手术机器人获批医疗器械注册证</title>
+    <link>http://127.0.0.1:8765/news/n5.html</link>
+    <description>&lt;p&gt;本报讯 栖川医疗器械有限公司日前宣布，其自主研发的骨科手术机器人获批医疗器械注册证。该手术机器人可辅助医生完成人工关节置换手术，定位精度达到亚毫米级。公司表示，将加快产品在省内医院的推广应用，并开展骨科植入物配套研发。&lt;/p&gt;&lt;p&gt;责任编辑：秦源日报编辑部&lt;/p&gt;</description>
+    <category>医疗器械</category>
+    <pubDate>Sun, 15 Nov 2026 16:05:00 +0800</pubDate>
+  </item>
+  <item>
+    <title>秦源高新区开展低空飞行服务试点</title>
+    <link>http://127.0.0.1:8765/news/n4.html</link>
+    <description>&lt;p&gt;本报讯 秦源高新区低空飞行服务站近日投入试运行，为辖区无人机企业提供空域申请、飞行计划报备和气象信息等飞行服务。澄翼航空等企业已在试点区域开展无人机巡检和应急救援演练。高新区表示，将加快低空智联网建设，探索空域管理新模式，为低空经济发展提供保障。&lt;/p&gt;&lt;p&gt;责任编辑：秦源日报编辑部&lt;/p&gt;</description>
+    <category>低空经济</category>
+    <pubDate>Thu, 12 Nov 2026 10:20:00 +0800</pubDate>
+  </item>
+  <item>
+    <title>秦源市公布首批智能制造标杆工厂名单</title>
+    <link>http://127.0.0.1:8765/news/n3.html</link>
+    <description>&lt;p&gt;本报讯 秦源市工业和信息化局日前公布首批智能制造标杆工厂名单，8家企业入选。入选工厂普遍建成工业互联网平台，应用数字孪生、机械臂和协作机器人等技术，生产效率平均提升28%。市里将对标杆工厂给予资金奖励，并组织企业开展数字化转型经验交流。&lt;/p&gt;&lt;p&gt;责任编辑：秦源日报编辑部&lt;/p&gt;</description>
+    <category>智能制造</category>
+    <pubDate>Tue, 10 Nov 2026 07:45:00 +0800</pubDate>
+  </item>
+  <item>
+    <title>秦源高新区百兆瓦时储能电站项目并网运行</title>
+    <link>http://127.0.0.1:8765/news/n2.html</link>
+    <description>&lt;p&gt;本报讯 11月5日，汉溪储能科技有限公司在秦源高新区建设的百兆瓦时储能电站项目并网运行。项目采用钠离子电池与锂电池混合储能技术，储能容量100兆瓦时，可为区域电网提供调峰服务。该储能电站配套建设分布式光伏，年发电量约1200万千瓦时，投运后每年可减少碳排放约9000吨。汉溪储能有关负责人介绍，项目采用自主研发的电池管理系统和热管理装置，钠离子电池在低温环境下仍能保持较高效率。&lt;/p&gt;&lt;p&gt;责任编辑：秦源日报编辑部&lt;/p&gt;</description>
+    <category>储能</category>
+    <pubDate>Fri, 06 Nov 2026 09:10:00 +0800</pubDate>
+  </item>
+  <item>
+    <title>澄翼航空无人机配送航线在栎川县开通</title>
+    <link>http://127.0.0.1:8765/news/n1.html</link>
+    <description>&lt;p&gt;本报讯 11月2日，澄翼航空科技有限公司在栎川县开通首条无人机配送航线。物流无人机从县城配送站起飞，可将快递包裹送到18公里外的山区乡镇，单程飞行约20分钟，有效解决山区快递“最后一公里”难题。据介绍，该航线首期每天安排配送航班12架次，后续将根据需求增加航线。&lt;/p&gt;&lt;p&gt;责任编辑：秦源日报编辑部&lt;/p&gt;</description>
+    <category>低空经济</category><category>无人机配送</category>
+    <pubDate>Tue, 03 Nov 2026 08:30:00 +0800</pubDate>
+  </item>
+</channel>
+</rss>

@@ -1,0 +1,5 @@
+Mathematics in Lean - Avigad et al. (2025)
+
+Link: https://leanprover-community.github.io/mathematics_in_lean/
+
+Not included in this repository. Its source repository is under the Apache License 2.0, which requires a copy of that licence with every copy of the work, so it is linked here instead of included. Read or download it free at the link above.

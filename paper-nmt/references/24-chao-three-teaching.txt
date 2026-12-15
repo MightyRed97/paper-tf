@@ -1,0 +1,14 @@
+[24] Chao, G., Zhang, K., Wang, X., Chu, D., 2024. Three-teaching: a three-way decision framework to handle noisy labels. Applied Soft Computing 154, 111400.
+
+Guoqing Chao, Kaiwen Zhang, Xiru Wang and Dianhui Chu. Three-teaching: A three-way decision
+framework to handle noisy labels. Applied Soft Computing, 154:111400, 2024.
+DOI: https://doi.org/10.1016/j.asoc.2024.111400
+
+Access: Elsevier journal article behind a paywall; the PDF is not stored.
+
+Verification (Crossref, 2026-12-14): authors Guoqing Chao, Kaiwen Zhang, Xiru Wang, Dianhui Chu;
+Applied Soft Computing, volume 154, article 111400, 2024.
+
+Used in the paper for: recent work that brings three-way decisions to learning with noisy labels,
+as its title states. It is cited as related work on three-way handling of noisy training data,
+which the paper applies to sentence pairs.

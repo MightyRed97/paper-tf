@@ -1,0 +1,5 @@
+Mathematics for Machine Learning - Deisenroth et al. (2020)
+
+Link: https://mml-book.github.io/
+
+Not included in this repository. The free PDF is offered for personal use only and may not be redistributed. Read or download it free at the link above.

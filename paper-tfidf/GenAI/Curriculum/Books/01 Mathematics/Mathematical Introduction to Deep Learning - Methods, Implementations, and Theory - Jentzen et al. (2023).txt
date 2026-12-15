@@ -1,0 +1,5 @@
+Mathematical Introduction to Deep Learning - Methods, Implementations, and Theory - Jentzen et al. (2023)
+
+Link: https://arxiv.org/abs/2310.20360
+
+Not included in this repository. It is on arXiv under arXiv's default licence (http://arxiv.org/licenses/nonexclusive-distrib/1.0/), which does not allow others to redistribute it. Read or download it free at the link above.

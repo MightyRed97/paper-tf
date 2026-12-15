@@ -1,0 +1,5 @@
+The Matrix Cookbook - Petersen et al. (2012)
+
+Link: https://www.math.uwaterloo.ca/~hwolkowi/matrixcookbook.pdf
+
+Not included in this repository. The PDF states no licence that allows others to redistribute it. Read or download it free at the link above.

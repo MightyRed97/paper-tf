@@ -1,0 +1,5 @@
+Convex Optimization - Boyd et al. (2004)
+
+Link: https://web.stanford.edu/~boyd/cvxbook/
+
+Not included in this repository. The book is under its publisher's copyright. The authors or the publisher offer a free copy, but no licence allows others to redistribute it. Read or download it free at the link above.

@@ -1,0 +1,5 @@
+Lecture Notes - Optimization for Machine Learning - Hazan (2019)
+
+Link: https://arxiv.org/abs/1909.03550
+
+Not included in this repository. It is on arXiv under arXiv's default licence (http://arxiv.org/licenses/nonexclusive-distrib/1.0/), which does not allow others to redistribute it. Read or download it free at the link above.

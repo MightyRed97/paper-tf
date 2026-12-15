@@ -1,0 +1,11 @@
+Guo, P., Xiao, K., Wang, X., Li, D., 2024. Multi-source heterogeneous data access management framework and key technologies for electric power Internet of Things. Global Energy Interconnection 7 (1), 94–105.
+
+DOI: https://doi.org/10.1016/j.gloei.2024.01.009
+
+Verification: The DOI record on Crossref confirms the title, authors, venue, year, volume, issue and pages (checked 2026-12-06).
+The article is open access (CC BY-NC-ND 4.0 according to Crossref), but the full text could not be downloaded automatically (ScienceDirect blocks automated requests).
+
+Affiliation of the first author (OpenAlex record): China Electric Power Research Institute Co. Ltd., Beijing 100192, China.
+
+Abstract (OpenAlex record, retrieved 2026-12-06):
+The power Internet of Things (IoT) is a significant trend in technology and a requirement for national strategic development. With the deepening digital transformation of the power grid, China’s power system has initially built a power IoT architecture comprising a perception, network, and platform application layer. However, owing to the structural complexity of the power system, the construction of the power IoT continues to face problems such as complex access management of massive heterogeneous equipment, diverse IoT protocol access methods, high concurrency of network communications, and weak data security protection. To address these issues, this study optimizes the existing architecture of the power IoT and designs an integrated management framework for the access of multi-source heterogeneous data in the power IoT, comprising cloud, pipe, edge, and terminal parts. It further reviews and analyzes the key technologies involved in the power IoT, such as the unified management of the physical model, high concurrent access, multi-protocol access, multi-source heterogeneous data storage management, and data security control, to provide a more flexible, efficient, secure, and easy-to-use solution for multi-source heterogeneous data access in the power IoT.

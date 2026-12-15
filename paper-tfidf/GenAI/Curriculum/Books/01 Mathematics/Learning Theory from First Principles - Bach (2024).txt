@@ -1,0 +1,5 @@
+Learning Theory from First Principles - Bach (2024)
+
+Link: https://www.di.ens.fr/~fbach/ltfp_book.pdf
+
+Not included in this repository. Copyright in the work has been licensed exclusively to The MIT Press, and the free PDF on the author's website gives no licence to redistribute it. Read or download it free at the link above.

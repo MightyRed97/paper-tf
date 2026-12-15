@@ -1,0 +1,5 @@
+Reinforcement Learning from Human Feedback - Lambert (2026)
+
+Link: https://rlhfbook.com/
+
+Not included in this repository. Neither the PDF nor its arXiv record (arXiv's default licence) gives a licence that allows others to redistribute it. Read or download it free at the link above.

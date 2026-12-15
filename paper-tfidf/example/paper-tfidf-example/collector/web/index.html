@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data collection console</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header>
+  <h1>Data collection console</h1>
+  <div id="summary" class="summary"></div>
+</header>
+<nav id="tabs" role="tablist">
+  <button role="tab" data-tab="search" class="active">Search</button>
+  <button role="tab" data-tab="topics">Topics</button>
+  <button role="tab" data-tab="sources">Sources</button>
+  <button role="tab" data-tab="maintenance">Maintenance</button>
+</nav>
+<main>
+  <section id="left">
+    <div id="tab-search" class="tab">
+      <form id="search-form">
+        <input id="q" list="suggestions" placeholder="Search, e.g. drone delivery" autocomplete="off" aria-label="Query">
+        <datalist id="suggestions"></datalist>
+        <select id="mode" aria-label="Ranking">
+          <option value="fused">BM25 + graph, Eq. (16)</option>
+          <option value="graph">Graph search, Eq. (15)</option>
+          <option value="bm25">BM25 only</option>
+        </select>
+        <button type="submit">Search</button>
+      </form>
+      <p id="search-info" class="muted"></p>
+      <ol id="results" class="cards"></ol>
+      <div id="search-more"></div>
+    </div>
+    <div id="tab-topics" class="tab hidden">
+      <p class="muted">Keyword communities found by label propagation (Eq. 13). Items are stored in the partition of
+        their dominant community (Eq. 14). A community is hot when at least 30 items were placed in it in the last
+        seven days, and at least three times its weekly mean of the four weeks before.</p>
+      <div id="topics"></div>
+      <div id="topic-items"></div>
+    </div>
+    <div id="tab-sources" class="tab hidden">
+      <p class="muted">Template terms are the words that the source factor of Eq. (4) suppresses for a source
+        (b<sub>s</sub>(t) &lt; 0.5): frequent in the source and rare elsewhere. The coverage is the share of the
+        source's items that contain the word.</p>
+      <div id="sources"></div>
+    </div>
+    <div id="tab-maintenance" class="tab hidden">
+      <div id="maint-summary"></div>
+      <p><button id="audit">Compare the keyword sets with a recomputation</button> <span id="audit-result" class="muted"></span></p>
+      <div id="maint-days"></div>
+    </div>
+  </section>
+  <section id="right">
+    <p id="placeholder" class="muted">Select an item to see its keyword points, its links and the graph around it.</p>
+    <article id="item" class="hidden"></article>
+  </section>
+</main>
+<script src="/static/app.js"></script>
+</body>
+</html>

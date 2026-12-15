@@ -1,0 +1,49 @@
+{
+ "GOV": {
+  "type_level": 0.11799410029498525,
+  "source_specific": 0.0,
+  "n_items": 339,
+  "gold_size": 9.581268582755204,
+  "idf_type_level_median": 3.142189806288094
+ },
+ "NEWS": {
+  "type_level": 0.21367521367521367,
+  "source_specific": 0.0,
+  "n_items": 468,
+  "gold_size": 9.127132217506206,
+  "idf_type_level_median": 2.5223908874524428
+ },
+ "ENT": {
+  "type_level": 2.345679012345679,
+  "source_specific": 0.0,
+  "n_items": 162,
+  "gold_size": 8.511142891192945,
+  "idf_type_level_median": 3.9324895168987934
+ },
+ "ACAD": {
+  "type_level": 1.1377245508982037,
+  "source_specific": 0.0,
+  "n_items": 167,
+  "gold_size": 8.966865227103499,
+  "idf_type_level_median": 4.687334020145132
+ },
+ "PAT": {
+  "type_level": 2.125984251968504,
+  "source_specific": 0.0,
+  "n_items": 127,
+  "gold_size": 8.455760095011877,
+  "idf_type_level_median": 4.305667466320708
+ },
+ "WECHAT": {
+  "type_level": 0.16877637130801687,
+  "source_specific": 0.0,
+  "n_items": 237,
+  "gold_size": 9.361832061068702,
+  "idf_type_level_median": 2.9727707086815016
+ },
+ "All": {
+  "type_level": 0.68,
+  "source_specific": 0.0
+ },
+ "idf_core_median": 4.0506390204912375
+}

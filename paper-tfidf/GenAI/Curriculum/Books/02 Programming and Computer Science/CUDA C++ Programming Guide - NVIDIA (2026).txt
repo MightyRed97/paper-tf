@@ -1,0 +1,5 @@
+CUDA C++ Programming Guide - NVIDIA (2026)
+
+Link: https://docs.nvidia.com/cuda/cuda-c-programming-guide/
+
+Not included in this repository. The document is marked "All rights reserved". Read or download it free at the link above.

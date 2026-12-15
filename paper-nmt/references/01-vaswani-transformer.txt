@@ -1,0 +1,10 @@
+[1] Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones, L., Gomez, A.N., Kaiser, Ł., Polosukhin, I., 2017. Attention is all you need. In: Advances in Neural Information Processing Systems 30 (NeurIPS 2017), pp. 5998–6008.
+
+Link: https://arxiv.org/abs/1706.03762
+
+Access: free to read on arXiv. The PDF is not included in this public repository, because arXiv's
+default licence (http://arxiv.org/licenses/nonexclusive-distrib/1.0/) does not allow others to
+redistribute it. Read it at the link above.
+
+Used in the paper for: the Transformer architecture of the translation model, a compact pre-norm
+Transformer with two encoder and two decoder layers.

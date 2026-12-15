@@ -1,0 +1,14 @@
+[23] Wang, X., Wang, Y., Wang, L., 2004. Improving fuzzy c-means clustering based on feature-weight learning. Pattern Recognition Letters 25 (10), 1123–1132.
+
+Xizhao Wang, Yadong Wang and Lijuan Wang. Improving fuzzy c-means clustering based on
+feature-weight learning. Pattern Recognition Letters, 25(10):1123-1132, 2004.
+DOI: https://doi.org/10.1016/j.patrec.2004.03.008
+
+Access: Elsevier journal article behind a paywall; the PDF is not stored.
+
+Verification (Crossref, 2026-12-14): authors Xizhao Wang, Yadong Wang, Lijuan Wang; Pattern
+Recognition Letters, volume 25, issue 10, pages 1123-1132, 2004.
+
+Used in the paper for: the general idea, stated in the title, of learning feature weights inside
+a fuzzy clustering procedure instead of treating all features as equally important. The paper
+cites it only for that idea; the weighting rule used here (fuzzy entropy) is different.

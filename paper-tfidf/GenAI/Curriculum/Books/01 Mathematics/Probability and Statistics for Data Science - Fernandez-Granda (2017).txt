@@ -1,0 +1,5 @@
+Probability and Statistics for Data Science - Fernandez-Granda (2017)
+
+Link: https://cims.nyu.edu/~cfgranda/
+
+Not included in this repository. The PDF states no licence that allows others to redistribute it. Read or download it free at the link above.

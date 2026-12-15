@@ -1,0 +1,5 @@
+[8] Zhu, Z., Liang, J., Li, D., Yu, H., Liu, G., 2019. Hot topic detection based on a refined TF-IDF algorithm. IEEE Access 7, 26996–27007.
+
+DOI: https://doi.org/10.1109/ACCESS.2019.2893980
+
+The PDF is not included in this public repository. The article carries the IEEE notice "Personal use is also permitted, but republication/redistribution requires IEEE permission". Read it at the link above.

@@ -1,0 +1,5 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+*.bat -text
+# keep the example and its offline kit byte for byte
+paper-tfidf/example/** -text

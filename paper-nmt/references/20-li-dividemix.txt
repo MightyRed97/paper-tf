@@ -1,0 +1,11 @@
+[20] Li, J., Socher, R., Hoi, S.C.H., 2020. DivideMix: learning with noisy labels as semi-supervised learning. In: International Conference on Learning Representations (ICLR 2020).
+
+Link: https://arxiv.org/abs/2002.07394
+
+Access: free to read on arXiv. The PDF is not included in this public repository, because arXiv's
+default licence (http://arxiv.org/licenses/nonexclusive-distrib/1.0/) does not allow others to
+redistribute it. Read it at the link above.
+
+Used in the paper for: dividing the training data with a mixture model fitted to the per-sample
+loss and treating the high-loss part as unlabelled data, the idea that the Loss-GMM+NST baseline
+follows.

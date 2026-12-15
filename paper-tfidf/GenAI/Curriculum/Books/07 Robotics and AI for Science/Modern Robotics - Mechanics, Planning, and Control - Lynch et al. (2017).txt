@@ -1,0 +1,5 @@
+Modern Robotics - Mechanics, Planning, and Control - Lynch et al. (2017)
+
+Link: https://hades.mech.northwestern.edu/index.php/Modern_Robotics
+
+Not included in this repository. The free PDF is offered for personal use only and may not be redistributed. Read or download it free at the link above.

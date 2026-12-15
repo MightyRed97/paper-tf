@@ -1,0 +1,5 @@
+The Elements of Differentiable Programming - Blondel et al. (2024)
+
+Link: https://arxiv.org/abs/2403.14606
+
+Not included in this repository. It is on arXiv under arXiv's default licence (http://arxiv.org/licenses/nonexclusive-distrib/1.0/), which does not allow others to redistribute it. Read or download it free at the link above.

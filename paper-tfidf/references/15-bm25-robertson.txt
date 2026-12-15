@@ -1,0 +1,5 @@
+[15] Robertson, S., Zaragoza, H., 2009. The probabilistic relevance framework: BM25 and beyond. Foundations and Trends in Information Retrieval 3 (4), 333–389.
+
+DOI: https://doi.org/10.1561/1500000019
+
+The PDF is not included in this public repository. The monograph is under the authors' and publisher's copyright, and no licence allows others to redistribute it. Read it at the link above.

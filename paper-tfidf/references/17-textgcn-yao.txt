@@ -1,0 +1,6 @@
+[17] Yao, L., Mao, C., Luo, Y., 2019. Graph convolutional networks for text classification. Proceedings of the AAAI Conference on Artificial Intelligence 33 (01), 7370–7377.
+
+DOI: https://doi.org/10.1609/aaai.v33i01.33017370
+Preprint: https://arxiv.org/abs/1809.05679
+
+The PDF is not included in this public repository. The paper is marked "All rights reserved" by AAAI, and the preprint is under arXiv's default licence, which does not allow others to redistribute it. Read it at the link above.

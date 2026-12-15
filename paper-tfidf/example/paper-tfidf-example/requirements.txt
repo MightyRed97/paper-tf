@@ -1,0 +1,7 @@
+# The method and the collection system
+numpy>=2.0
+# Chinese word segmentation (without it, a segmenter that keeps only dictionary words is used)
+jieba>=0.42.1
+# The experiments of Section 7 only
+scipy>=1.10
+scikit-learn>=1.3

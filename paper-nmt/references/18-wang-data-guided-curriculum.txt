@@ -1,0 +1,15 @@
+[18] Wang, J., Yang, L., Wang, J., Guan, Y., Bai, L., Luo, H., 2025. A data-guided curriculum towards low-resource neural machine translation. Expert Systems with Applications 283, 127673.
+
+Jing Wang, Lina Yang, Jiale Wang, Yunguang Guan, Lin Bai and Huiwu Luo. A data-guided
+curriculum towards low-resource neural machine translation. Expert Systems with Applications,
+283:127673, 2025.
+DOI: https://doi.org/10.1016/j.eswa.2025.127673
+
+Access: Elsevier journal article behind a paywall; the PDF is not stored.
+
+Verification (Crossref, 2026-12-14): authors Jing Wang, Lina Yang, Jiale Wang, Yunguang Guan,
+Lin Bai, Huiwu Luo; Expert Systems with Applications, volume 283, article 127673, 2025.
+
+Used in the paper for: recent work on ordering the training data of low-resource neural machine
+translation by a curriculum derived from the data. It is cited only as an example of that line of
+work, as its title states.

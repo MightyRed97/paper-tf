@@ -1,0 +1,12 @@
+[6] He, J., Gu, J., Shen, J., Ranzato, M., 2020. Revisiting self-training for neural sequence generation. In: International Conference on Learning Representations (ICLR 2020).
+
+Link: https://arxiv.org/abs/1909.13788
+
+Access: free to read on arXiv. The PDF is not included in this public repository, because arXiv's
+default licence (http://arxiv.org/licenses/nonexclusive-distrib/1.0/) does not allow others to
+redistribute it. Read it at the link above.
+
+Used in the paper for: self-training, which pairs a source sentence with the model's own
+translation; the finding that self-training helps sequence generation mainly through perturbation
+of the input; the word dropping and blanking applied to the sources of pseudo pairs; and the
+Filter+NST baseline.

@@ -1,0 +1,11 @@
+Jiang, Z., Gao, B., He, Y., Han, Y., Doyle, P., Zhu, Q., 2021. Text classification using novel term weighting scheme-based improved TF-IDF for internet media reports. Mathematical Problems in Engineering 2021, 6619088.
+
+DOI: https://doi.org/10.1155/2021/6619088
+
+Verification: The DOI record on Crossref confirms the title, authors, venue and year; Crossref lists no retraction or correction notice (checked 2026-12-06).
+The article is open access (CC BY 4.0 according to Crossref), but the full text could not be downloaded automatically (the publisher and the TU Dublin repository copy both block automated requests).
+
+Affiliation of the first author (OpenAlex record): College of Information Science & Technology, Beijing University of Chemical Technology, Beijing 100029, China; Engineering Research Center of Intelligent PSE, Ministry of Education of China, Beijing 100029, China.
+
+Abstract (OpenAlex record, retrieved 2026-12-06):
+With the rapid development of the internet technology, a large amount of internet text data can be obtained. The text classification (TC) technology plays a very important role in processing massive text data, but the accuracy of classification is directly affected by the performance of term weighting in TC. Due to the original design of information retrieval (IR), term frequency-inverse document frequency (TF-IDF) is not effective enough for TC, especially for processing text data with unbalanced distributions in internet media reports. Therefore, the variance between the DF value of a particular term and the average of all DFs DF¯ , namely, the document frequency variance (ADF), is proposed to enhance the ability in processing text data with unbalanced distribution. Then, the normal TF-IDF is modified by the proposed ADF for processing unbalanced text collection in four different ways, namely, TF-IADF, TF-IADF+, TF-IADFnorm, and TF-IADF+norm. As a result, an effective model can be established for the TC task of internet media reports. A series of simulations have been carried out to evaluate the performance of the proposed methods. Compared with TF-IDF on state-of-the-art classification algorithms, the effectiveness and feasibility of the proposed methods are confirmed by simulation results.

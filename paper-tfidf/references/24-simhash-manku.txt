@@ -1,0 +1,5 @@
+[24] Manku, G.S., Jain, A., Das Sarma, A., 2007. Detecting near-duplicates for web crawling. In: Proceedings of the 16th International Conference on World Wide Web (WWW '07), pp. 141–150.
+
+DOI: https://doi.org/10.1145/1242572.1242592
+
+The PDF is not included in this public repository. The paper states that its distribution "is limited to classroom use, and personal use by others". Read it at the link above.

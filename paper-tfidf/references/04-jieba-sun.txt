@@ -1,0 +1,11 @@
+Sun, J., 2020. Jieba Chinese text segmentation, version 0.42.1 [software]. GitHub repository, https://github.com/fxsjy/jieba (accessed 6 December 2026).
+
+URL: https://github.com/fxsjy/jieba
+
+Verification: The GitHub repository API (api.github.com/repos/fxsjy/jieba, checked 2026-12-06) confirms the owner (fxsjy), the MIT licence and the latest release, v0.42.1, published on 2020-01-20 (tags v0.42.1, v0.42, v0.41); the last push to the repository was on 2024-08-21 and the repository is not archived.
+PyPI (pypi.org/pypi/jieba/json, checked 2026-12-06) lists jieba 0.42.1, uploaded on 2020-01-20, author "Sun, Junyi", licence MIT. There is no paper; the software is the reference.
+
+Author (PyPI record): Sun, Junyi (GitHub user fxsjy).
+
+Description (repository README, retrieved 2026-12-06):
+Chinese word segmentation with three modes (accurate, full and search-engine mode) and an optional paddle mode (bidirectional GRU sequence labelling, jieba v0.40 and later). Segmentation scans a prefix dictionary to build a directed acyclic graph (DAG) of all candidate words in a sentence, uses dynamic programming to find the maximum-probability path based on word frequency, and handles out-of-vocabulary words with a character-based HMM decoded by the Viterbi algorithm. Keyword extraction: jieba.analyse.extract_tags(sentence, topK=20, withWeight=False, allowPOS=()) returns the topK words with the largest TF-IDF weights (default 20); the IDF corpus can be replaced with jieba.analyse.set_idf_path(file_name), and stop words can be set. jieba.analyse.textrank(...) offers TextRank keyword extraction with the same interface, by default keeping only the POS tags ns, n, vn and v.

@@ -1,0 +1,5 @@
+[13] Peng, B., Zhu, Y., Liu, Y., Bo, X., Shi, H., Hong, C., et al., 2025. Graph retrieval-augmented generation: a survey. ACM Transactions on Information Systems 44 (2), 1–52.
+
+Link: https://arxiv.org/abs/2408.08921
+
+The PDF is not included in this public repository. The preprint is on arXiv under arXiv's default licence (http://arxiv.org/licenses/nonexclusive-distrib/1.0/), which does not allow others to redistribute it. Read it at the link above.

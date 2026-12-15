@@ -1,0 +1,15 @@
+[11] Zadeh, L.A., 1965. Fuzzy sets. Information and Control 8 (3), 338–353.
+
+L. A. Zadeh. Fuzzy sets. Information and Control, 8(3):338-353, 1965.
+DOI: https://doi.org/10.1016/S0019-9958(65)90241-X
+
+Access: Elsevier journal article. OpenAlex lists it as free to read on the publisher site
+(bronze open access), but the publisher site refuses automated downloads, so the PDF is not
+stored here. Read it at the DOI link above.
+
+Verification (Crossref, 2026-12-14): title "Fuzzy sets", author L.A. Zadeh, Information and
+Control, volume 8, issue 3, pages 338-353, 1965.
+
+Used in the paper for: the definition of a fuzzy set as a membership function with values in
+[0, 1], which underlies the clean, doubtful and bad memberships of each pair feature and the
+clean, fuzzy and noisy memberships of each sentence pair.
